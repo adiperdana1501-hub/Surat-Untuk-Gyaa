@@ -1,0 +1,220 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Georgiana Nazwa ❤️</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #f7f2eb;
+  color: #59483d;
+  font-family: Georgia, serif;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.container {
+  background: #fffdf9;
+  max-width: 480px;
+  width: 100%;
+  padding: 40px 28px;
+  border-radius: 22px;
+  text-align: center;
+  box-shadow: 0 12px 40px #78634b18;
+  animation: appear 1.2s ease;
+}
+
+@keyframes appear {
+  from { opacity: 0; transform: translateY(25px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.heart {
+  font-size: 45px;
+  animation: beat 1.3s infinite;
+}
+
+@keyframes beat {
+  50% { transform: scale(1.2); }
+}
+
+.small {
+  font-family: Arial, sans-serif;
+  font-size: 11px;
+  letter-spacing: 4px;
+  color: #b59a80;
+  margin: 22px 0 15px;
+}
+
+h1 {
+  font-size: 32px;
+  line-height: 1.3;
+  margin-bottom: 20px;
+}
+
+p {
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  line-height: 1.9;
+  color: #78685c;
+  margin-bottom: 17px;
+}
+
+.line {
+  width: 55px;
+  height: 2px;
+  background: #c7a98c;
+  margin: 25px auto;
+}
+
+button {
+  border: none;
+  background: #8d7160;
+  color: white;
+  padding: 15px 25px;
+  border-radius: 30px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: .3s;
+  margin-top: 10px;
+}
+
+button:hover {
+  background: #6e5547;
+  transform: scale(1.05);
+}
+
+#surprise {
+  display: none;
+  margin-top: 25px;
+  padding: 20px;
+  background: #f8f0e8;
+  border-radius: 15px;
+  animation: appear .8s ease;
+}
+
+.signature {
+  margin-top: 30px;
+  font-style: italic;
+  color: #a18570;
+  font-size: 14px;
+}
+
+.footer {
+  margin-top: 25px;
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: #b9a797;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <div class="heart">🤎</div>
+
+  <div class="small">A LITTLE LETTER FOR YOU</div>
+
+  <h1>I'm Sorry,<br>Georgiana Nazwa.</h1>
+
+  <div class="line"></div>
+
+  <p>
+    Hai, sayang.
+    Aku tahu mungkin ada hal dari aku yang
+    bikin kamu kecewa, sedih, atau bahkan kesal.
+  </p>
+
+  <p>
+    Aku mau minta maaf, bukan karena aku takut
+    kamu marah, tapi karena aku sadar bahwa
+    perasaan kamu itu berharga.
+  </p>
+
+  <p>
+    Aku memang bukan cowok paling sempurna.
+    Kadang otakku suka error, egoku suka
+    update sendiri, dan mulutku kadang
+    tidak sinkron dengan hati.
+  </p>
+
+  <p>
+    Tapi satu hal yang perlu kamu tahu:
+    aku tidak pernah ingin menjadi alasan
+    kamu kehilangan senyum.
+  </p>
+
+  <div class="line"></div>
+
+  <h2 style="font-size:21px; margin-bottom:15px;">
+    Can we start again? 🥺
+  </h2>
+
+  <p>
+    Aku tidak janji akan selalu benar,
+    tapi aku janji akan terus belajar
+    menjadi seseorang yang lebih baik
+    untuk kita.
+  </p>
+
+  <p>
+    Terima kasih sudah hadir di hidupku,
+    Georgiana. Kamu tetap menjadi salah
+    satu hal paling indah yang aku punya.
+  </p>
+
+  <button onclick="forgive()">
+    Aku mau bilang sesuatu 🤍
+  </button>
+
+  <div id="surprise">
+    <h2>YEAY! 🥹❤️</h2>
+    <p>
+      Makasih sudah membaca sampai sini.
+      Tapi jangan senyum-senyum dulu,
+      aku masih punya banyak hutang peluk
+      dan cium yang harus dibayar!
+    </p>
+    <p>
+      I love you, Georgiana Nazwa.
+      More than yesterday, less than tomorrow.
+    </p>
+  </div>
+
+  <div class="signature">
+    With love,<br>
+    Muhammad Adi Perdana.
+  </div>
+
+  <div class="footer">
+    MADE WITH LOVE, JUST FOR YOU.
+  </div>
+
+</div>
+
+<script>
+function forgive() {
+  document.getElementById("surprise").style.display = "block";
+
+  document.querySelector("button").innerText =
+    "Kamu memang kesayanganku! ❤️";
+
+  document.querySelector("button").disabled = true;
+}
+</script>
+
+</body>
+</html>
